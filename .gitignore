@@ -40,5 +40,6 @@ next-env.d.ts
 /.wrangler/
 /.pnpm-store/
 /.dev-server*.log
+/site-upload*.tar.gz
 /outputs/
 /work/
