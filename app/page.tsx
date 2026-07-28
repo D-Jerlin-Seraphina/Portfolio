@@ -82,7 +82,7 @@ export default function Home() {
   return (
     <main id="top">
       <nav className="nav wrap" aria-label="Primary navigation">
-        <a className="monogram" href="#top" aria-label="D. Jerlin Seraphina, home">JS</a>
+        <a className="monogram" href="#top" aria-label="D Jerlin Seraphina, home">JS</a>
         <div className="navLinks">
           <a href="#work">Work</a>
           <a href="#experience">Experience</a>
@@ -95,7 +95,7 @@ export default function Home() {
         <div className="heroCopy">
           <p className="eyebrow"><span /> Open to ML &amp; software opportunities</p>
           <h1>I build <span>intelligent</span> systems that are useful beyond the demo.</h1>
-          <p className="intro">I&apos;m <strong>D. Jerlin Seraphina</strong>, a Computer Science student and aspiring Machine Learning Engineer who enjoys taking ideas from data and models to reliable, usable products.</p>
+          <p className="intro">I&apos;m <strong>D Jerlin Seraphina</strong>, a Computer Science student and aspiring Machine Learning Engineer who enjoys taking ideas from data and models to reliable, usable products.</p>
           <div className="heroActions">
             <a className="button primary" href="#work">See my work <span>↓</span></a>
             <a className="button secondary" href="/Jerlin-Seraphina-Resume.docx" download>Download resume <span>↘</span></a>
@@ -113,7 +113,7 @@ export default function Home() {
               <span className="depthPlane planeTwo" />
               <span className="depthOrb" />
             </div>
-            <img src="/jerlin-photo.jpg" alt="D. Jerlin Seraphina" />
+            <img src="/jerlin-photo.jpg" alt="D Jerlin Seraphina" />
             <span className="portraitAccent" aria-hidden="true" />
           </div>
           <div className="portraitNote"><span>Based in India</span><span>B.Tech CSE · 2027</span></div>
@@ -202,7 +202,7 @@ export default function Home() {
           <p className="eyebrow"><span /> Available for the right opportunity</p>
           <h2>Let&apos;s build something<br /><em>people can rely on.</em></h2>
           <a className="footerEmail" href="mailto:jerlinsera2005@gmail.com">jerlinsera2005@gmail.com <span>↗</span></a>
-          <div className="footerBottom"><span>© 2026 D. Jerlin Seraphina</span><div><a href="https://www.linkedin.com/in/jerlin-seraphina/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/D-Jerlin-Seraphina" target="_blank" rel="noreferrer">GitHub</a><a href="#top">Back to top ↑</a></div></div>
+          <div className="footerBottom"><span>© 2026 D Jerlin Seraphina</span><div><a href="https://www.linkedin.com/in/jerlin-seraphina/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/D-Jerlin-Seraphina" target="_blank" rel="noreferrer">GitHub</a><a href="#top">Back to top ↑</a></div></div>
         </div>
       </footer>
     </main>
