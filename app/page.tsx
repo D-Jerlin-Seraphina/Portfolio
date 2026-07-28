@@ -94,7 +94,7 @@ export default function Home() {
       <header className="hero wrap">
         <div className="heroCopy">
           <p className="eyebrow"><span /> Open to ML &amp; software opportunities</p>
-          <h1>I build intelligent systems that are useful beyond the demo.</h1>
+          <h1>I build <span>intelligent</span> systems that are useful beyond the demo.</h1>
           <p className="intro">I&apos;m <strong>D. Jerlin Seraphina</strong>, a Computer Science student and aspiring Machine Learning Engineer who enjoys taking ideas from data and models to reliable, usable products.</p>
           <div className="heroActions">
             <a className="button primary" href="#work">See my work <span>↓</span></a>
@@ -110,6 +110,9 @@ export default function Home() {
           <div className="portraitFrame">
             <img src="/jerlin-photo.jpg" alt="D. Jerlin Seraphina" />
             <span className="portraitAccent" aria-hidden="true" />
+            <span className="floatTag tagOne" aria-hidden="true">ML</span>
+            <span className="floatTag tagTwo" aria-hidden="true">build + learn</span>
+            <span className="spark" aria-hidden="true">✦</span>
           </div>
           <div className="portraitNote"><span>Based in India</span><span>B.Tech CSE · 2027</span></div>
         </div>
