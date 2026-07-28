@@ -108,11 +108,13 @@ export default function Home() {
         </div>
         <div className="portraitColumn">
           <div className="portraitFrame">
+            <div className="depthScene" aria-hidden="true">
+              <span className="depthPlane planeOne" />
+              <span className="depthPlane planeTwo" />
+              <span className="depthOrb" />
+            </div>
             <img src="/jerlin-photo.jpg" alt="D. Jerlin Seraphina" />
             <span className="portraitAccent" aria-hidden="true" />
-            <span className="floatTag tagOne" aria-hidden="true">ML</span>
-            <span className="floatTag tagTwo" aria-hidden="true">build + learn</span>
-            <span className="spark" aria-hidden="true">✦</span>
           </div>
           <div className="portraitNote"><span>Based in India</span><span>B.Tech CSE · 2027</span></div>
         </div>
